@@ -1,0 +1,15 @@
+# Backups der Live-Doc-Roots (Versionierung erfolgt über Git)
+*.bak
+*.bak.*
+*.bak-*
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
+
+# Logs / temporär
+*.log
+*.tmp

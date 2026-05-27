@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PfotenSprint | Hundesportverein</title>
+    <meta
+      name="description"
+      content="PfotenSprint e.V. - Agility, Obedience, Rally und Teamtraining für Mensch und Hund."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#top" class="brand" aria-label="PfotenSprint Startseite">
+          <span class="brand-mark">PS</span>
+          <div>
+            <span class="brand-name">PfotenSprint</span>
+            <span class="brand-sub">Hundesportverein e.V.</span>
+          </div>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="mainNav">
+          <a href="#training">Training</a>
+          <a href="#kalender">Kalender</a>
+          <a href="#team">Trainer</a>
+          <a href="#mitglied">Mitglied werden</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container reveal">
+        <div class="hero-copy">
+          <p class="tag">Mensch. Hund. Team.</p>
+          <h1>Hundesport mit Herz, Tempo und Struktur</h1>
+          <p>
+            Bei PfotenSprint trainieren Anfänger und Turnierstarter gemeinsam: klar,
+            fair und mit Fokus auf Spaß, Bindung und saubere Technik.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#mitglied">Probetraining buchen</a>
+            <a class="btn ghost" href="#kalender">Nächste Termine</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <h2>Diese Woche</h2>
+          <ul>
+            <li><strong>Mo 18:00</strong> Agility Basics</li>
+            <li><strong>Mi 19:00</strong> Rally Obedience</li>
+            <li><strong>Sa 10:00</strong> Junghunde Parcours</li>
+          </ul>
+          <p class="hero-note">Gelände mit Flutlicht, Gerätepark und eingezäunter Freilauffläche.</p>
+        </div>
+      </section>
+
+      <section id="training" class="container section reveal">
+        <h2>Trainingsbereiche</h2>
+        <div class="cards">
+          <article class="card accent-a">
+            <h3>Agility</h3>
+            <p>Parcoursarbeit mit klaren Linien, Zonenfokus und Aufbau von Teamdynamik.</p>
+          </article>
+          <article class="card accent-b">
+            <h3>Obedience</h3>
+            <p>Präzision, Impulskontrolle und zuverlässige Signale unter Ablenkung.</p>
+          </article>
+          <article class="card accent-c">
+            <h3>Rally</h3>
+            <p>Abwechslungsreiche Stationsläufe für Kommunikation und saubere Fußarbeit.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="kalender" class="container section split reveal">
+        <div>
+          <h2>Termine im April</h2>
+          <div class="schedule">
+            <p><span>12.04.</span> Vereins-Workshop: Startlinienruhe</p>
+            <p><span>19.04.</span> Fun-Turnier intern</p>
+            <p><span>27.04.</span> Schnuppernachmittag für Neumitglieder</p>
+          </div>
+        </div>
+        <aside class="info-box">
+          <h3>Ort</h3>
+          <p>Sportplatz Süd, Platz 3, 12345 Musterstadt</p>
+          <h3>Kontakt</h3>
+          <p>info@pfotensprint.de</p>
+          <p>+49 170 1234567</p>
+        </aside>
+      </section>
+
+      <section id="team" class="container section reveal">
+        <h2>Trainerteam</h2>
+        <div class="team-grid">
+          <article>
+            <h3>Lea &amp; Koda</h3>
+            <p>Agility Aufbau und Turniervorbereitung</p>
+          </article>
+          <article>
+            <h3>Farid &amp; Nala</h3>
+            <p>Rally Obedience und Anfängergruppen</p>
+          </article>
+          <article>
+            <h3>Sina &amp; Bex</h3>
+            <p>Alltagstraining und Junghundekurse</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="mitglied" class="container section cta reveal">
+        <h2>Werde Teil von PfotenSprint</h2>
+        <p>Buche ein kostenloses Probetraining und lerne Verein, Gelände und Trainer kennen.</p>
+        <a class="btn" href="mailto:info@pfotensprint.de">Jetzt anmelden</a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> PfotenSprint e.V.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

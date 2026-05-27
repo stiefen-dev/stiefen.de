@@ -1,0 +1,40 @@
+/* Print-Styles: kompaktes A4-Layout mit Bildern + textueller Liste */
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body { background: white; font-size: 10pt; }
+  .site-header, .controls, .btn-row, .modal-backdrop, .warnungen { display: none !important; }
+  .app { grid-template-columns: 1fr; min-height: auto; }
+  .workspace { padding: 0; }
+
+  .parcours-meta { margin-bottom: 0.4rem; page-break-after: avoid; }
+  .parcours-meta h2 { font-size: 1.15rem; }
+
+  /* Bilder-Grid kompakter für A4 */
+  .schilder-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
+  }
+  .schild-card {
+    box-shadow: none;
+    border: 1px solid #999;
+    page-break-inside: avoid;
+  }
+  .schild-head { padding: 0.2rem 0.4rem; background: white; }
+  .schild-num { font-size: 0.95rem; color: #000; }
+  .schild-img-wrap { padding: 0.15rem; aspect-ratio: 4 / 3; }
+  .schild-foot { padding: 0.25rem 0.4rem; }
+  .schild-name { font-size: 0.7rem; line-height: 1.2; }
+  .schild-meta { font-size: 0.6rem; }
+  .schild-hint { display: none; }
+
+  /* Textuelle Liste erst auf neuer Seite für Helfer/Richter */
+  .print-only { display: block !important; page-break-before: always; }
+  .schilderliste {
+    border: 1px solid #999;
+    page-break-inside: avoid;
+  }
+  .list-row { border-color: #ccc; padding: 0.3rem 0.6rem; }
+  .list-num { color: #333; }
+}
